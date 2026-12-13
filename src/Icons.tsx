@@ -1,0 +1,11 @@
+import Svg, { Path } from 'react-native-svg';
+type P = { size?: number; color: string; fill?: boolean };
+const base = (size: number, color: string) => ({ width: size, height: size, viewBox: '0 0 24 24', fill: 'none', stroke: color, strokeWidth: 1.8, strokeLinecap: 'round' as const, strokeLinejoin: 'round' as const });
+export const Play = ({ size = 28, color }: P) => <Svg {...base(size, color)}><Path d="M8 5.5v13l11-6.5z" fill={color} /></Svg>;
+export const Pause = ({ size = 28, color }: P) => <Svg {...base(size, color)}><Path d="M8.5 5.5v13M15.5 5.5v13" strokeWidth={3} /></Svg>;
+export const Next = ({ size = 26, color }: P) => <Svg {...base(size, color)}><Path d="M6 6l9 6-9 6zM18.5 6v12" fill={color} /></Svg>;
+export const Prev = ({ size = 26, color }: P) => <Svg {...base(size, color)}><Path d="M18 6l-9 6 9 6zM5.5 6v12" fill={color} /></Svg>;
+export const Plus = ({ size = 20, color }: P) => <Svg {...base(size, color)}><Path d="M12 5v14M5 12h14" /></Svg>;
+export const Library = ({ size = 20, color }: P) => <Svg {...base(size, color)}><Path d="M5 5v14M10 5v14M15.2 6.2l3.6 12.6" /></Svg>;
+export const Down = ({ size = 20, color }: P) => <Svg {...base(size, color)}><Path d="M6 9l6 6 6-6" /></Svg>;
+export const Trash = ({ size = 18, color }: P) => <Svg {...base(size, color)}><Path d="M5 7h14M10 7V5h4v2M7 7l1 12h8l1-12" /></Svg>;

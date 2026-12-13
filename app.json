@@ -1,0 +1,14 @@
+{
+  "expo": {
+    "name": "Aura",
+    "slug": "aura-player",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "ios": { "supportsTablet": false, "bundleIdentifier": "app.aura.player", "infoPlist": { "UIBackgroundModes": ["audio"], "CADisableMinimumFrameDurationOnPhone": true } },
+    "android": { "package": "app.aura.player" },
+    "web": { "bundler": "metro" },
+    "plugins": ["expo-audio", "expo-font", "expo-image"]
+  }
+}
